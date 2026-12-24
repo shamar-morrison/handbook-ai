@@ -1,0 +1,6 @@
+{
+  "index": "handbook",
+  "model": "@cf/qwen/qwen3-embedding-0.6b",
+  "clauses": 60,
+  "hash": "641bc908229a8455cab4fdf2df88b656c46d6a7874268a056f017528c7be1468"
+}

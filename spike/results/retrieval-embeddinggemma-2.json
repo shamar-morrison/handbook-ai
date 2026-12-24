@@ -1,0 +1,442 @@
+[
+  {
+    "q": "How late are you open on Thursdays?",
+    "rank": 1,
+    "top": [
+      {
+        "id": "hours-shop",
+        "score": 0.7739711144430663
+      },
+      {
+        "id": "hours-collection",
+        "score": 0.7055728891065933
+      },
+      {
+        "id": "hours-holidays",
+        "score": 0.6910516334429164
+      },
+      {
+        "id": "hours-phone",
+        "score": 0.6811634456998574
+      }
+    ]
+  },
+  {
+    "q": "Can I pick up my order on a Sunday?",
+    "rank": 1,
+    "top": [
+      {
+        "id": "hours-collection",
+        "score": 0.7456833948536807
+      },
+      {
+        "id": "hours-shop",
+        "score": 0.6942279183732806
+      },
+      {
+        "id": "hours-holidays",
+        "score": 0.681761883487254
+      },
+      {
+        "id": "returns-online",
+        "score": 0.6687958995752532
+      }
+    ]
+  },
+  {
+    "q": "How much notice do I need to book a two week holiday?",
+    "rank": 1,
+    "top": [
+      {
+        "id": "leave-requests",
+        "score": 0.7179847740946501
+      },
+      {
+        "id": "leave-busy",
+        "score": 0.7165048613992441
+      },
+      {
+        "id": "sick-on-leave",
+        "score": 0.7011679804587901
+      },
+      {
+        "id": "pay-probation",
+        "score": 0.6952113737806225
+      }
+    ]
+  },
+  {
+    "q": "What happens to leave I haven't used by the end of the year?",
+    "rank": 1,
+    "top": [
+      {
+        "id": "leave-carryover",
+        "score": 0.7895727756315979
+      },
+      {
+        "id": "leave-busy",
+        "score": 0.7433823377292873
+      },
+      {
+        "id": "leave-allowance",
+        "score": 0.724097258599448
+      },
+      {
+        "id": "sick-on-leave",
+        "score": 0.7184041404417811
+      }
+    ]
+  },
+  {
+    "q": "Can I text my manager to say I'm sick?",
+    "rank": 2,
+    "top": [
+      {
+        "id": "sick-return",
+        "score": 0.792180396132519
+      },
+      {
+        "id": "sick-reporting",
+        "score": 0.7665342100497872
+      },
+      {
+        "id": "sick-notes",
+        "score": 0.7352499105271565
+      },
+      {
+        "id": "sick-on-leave",
+        "score": 0.6956990561181884
+      }
+    ]
+  },
+  {
+    "q": "Do I get paid if I'm off ill for three weeks?",
+    "rank": 1,
+    "top": [
+      {
+        "id": "sick-pay",
+        "score": 0.7801237924997078
+      },
+      {
+        "id": "pay-day",
+        "score": 0.730905132913425
+      },
+      {
+        "id": "pay-probation",
+        "score": 0.7278565601266068
+      },
+      {
+        "id": "leave-jury",
+        "score": 0.7255756574164014
+      }
+    ]
+  },
+  {
+    "q": "A customer's kettle broke after four months. Can they have their money back?",
+    "rank": 1,
+    "top": [
+      {
+        "id": "returns-faulty",
+        "score": 0.7361860704864559
+      },
+      {
+        "id": "returns-standard",
+        "score": 0.6965567605522119
+      },
+      {
+        "id": "hours-weather",
+        "score": 0.6879926272449234
+      },
+      {
+        "id": "returns-no-receipt",
+        "score": 0.6871591700723494
+      }
+    ]
+  },
+  {
+    "q": "Can someone get cash back on a sale item they changed their mind about?",
+    "rank": 1,
+    "top": [
+      {
+        "id": "returns-sale",
+        "score": 0.7324532594513303
+      },
+      {
+        "id": "returns-price",
+        "score": 0.7010581056078773
+      },
+      {
+        "id": "returns-gifts",
+        "score": 0.6947252655609252
+      },
+      {
+        "id": "returns-no-receipt",
+        "score": 0.6942093229391213
+      }
+    ]
+  },
+  {
+    "q": "How much can I give an unhappy customer without asking anyone?",
+    "rank": 1,
+    "top": [
+      {
+        "id": "complaints-goodwill",
+        "score": 0.7486517688206371
+      },
+      {
+        "id": "returns-price",
+        "score": 0.7242316854401419
+      },
+      {
+        "id": "conduct-gifts",
+        "score": 0.7182203495146476
+      },
+      {
+        "id": "returns-no-receipt",
+        "score": 0.7127272813574524
+      }
+    ]
+  },
+  {
+    "q": "What's my discount on sale stuff?",
+    "rank": 1,
+    "top": [
+      {
+        "id": "pay-discount",
+        "score": 0.7102677586205715
+      },
+      {
+        "id": "returns-price",
+        "score": 0.6339478446535216
+      },
+      {
+        "id": "returns-sale",
+        "score": 0.6262373299915842
+      },
+      {
+        "id": "returns-no-receipt",
+        "score": 0.6221376387275123
+      }
+    ]
+  },
+  {
+    "q": "The 28th is a Sunday this month, when do I get paid?",
+    "rank": 1,
+    "top": [
+      {
+        "id": "pay-day",
+        "score": 0.8025440592082503
+      },
+      {
+        "id": "sick-pay",
+        "score": 0.6671278920258253
+      },
+      {
+        "id": "about-contacts",
+        "score": 0.666197810705813
+      },
+      {
+        "id": "leave-allowance",
+        "score": 0.6659200312820406
+      }
+    ]
+  },
+  {
+    "q": "A supplier wants to give me a $50 hamper. Is that okay?",
+    "rank": 1,
+    "top": [
+      {
+        "id": "conduct-gifts",
+        "score": 0.7565277327922285
+      },
+      {
+        "id": "complaints-goodwill",
+        "score": 0.6822087439157041
+      },
+      {
+        "id": "returns-approval",
+        "score": 0.6623962587745649
+      },
+      {
+        "id": "returns-online",
+        "score": 0.6590211128796263
+      }
+    ]
+  },
+  {
+    "q": "What's the shop's address?",
+    "rank": null,
+    "top": [
+      {
+        "id": "hours-shop",
+        "score": 0.7191350723325037
+      },
+      {
+        "id": "hours-holidays",
+        "score": 0.6906502565595419
+      },
+      {
+        "id": "hours-collection",
+        "score": 0.6855072010618023
+      },
+      {
+        "id": "conduct-fire",
+        "score": 0.6440297078018937
+      }
+    ]
+  },
+  {
+    "q": "Do staff get a company pension?",
+    "rank": null,
+    "top": [
+      {
+        "id": "pay-discount",
+        "score": 0.7242527182339692
+      },
+      {
+        "id": "leave-allowance",
+        "score": 0.7216242252046646
+      },
+      {
+        "id": "sick-pay",
+        "score": 0.7012318772669232
+      },
+      {
+        "id": "about-scope",
+        "score": 0.6920411376504343
+      }
+    ]
+  },
+  {
+    "q": "Can I bring my dog to work?",
+    "rank": null,
+    "top": [
+      {
+        "id": "leave-carryover",
+        "score": 0.6544271026124063
+      },
+      {
+        "id": "about-contacts",
+        "score": 0.6523971134825518
+      },
+      {
+        "id": "hours-phone",
+        "score": 0.6462710170922858
+      },
+      {
+        "id": "sick-return",
+        "score": 0.6421483359753022
+      }
+    ]
+  },
+  {
+    "q": "How much is delivery on online orders?",
+    "rank": null,
+    "top": [
+      {
+        "id": "returns-online",
+        "score": 0.7729368206254161
+      },
+      {
+        "id": "conduct-gifts",
+        "score": 0.6563136621885164
+      },
+      {
+        "id": "returns-price",
+        "score": 0.6259952643130657
+      },
+      {
+        "id": "returns-timing",
+        "score": 0.619032403040752
+      }
+    ]
+  },
+  {
+    "q": "Do I get extra pay for working Sundays?",
+    "rank": null,
+    "top": [
+      {
+        "id": "pay-day",
+        "score": 0.7422104421653197
+      },
+      {
+        "id": "sick-pay",
+        "score": 0.7289522943978316
+      },
+      {
+        "id": "pay-overtime",
+        "score": 0.7246053777026327
+      },
+      {
+        "id": "about-contacts",
+        "score": 0.7043417311272395
+      }
+    ]
+  },
+  {
+    "q": "Do you price match other shops?",
+    "rank": null,
+    "top": [
+      {
+        "id": "returns-price",
+        "score": 0.6994344759542355
+      },
+      {
+        "id": "conduct-gifts",
+        "score": 0.682109677400897
+      },
+      {
+        "id": "returns-online",
+        "score": 0.6784816784000149
+      },
+      {
+        "id": "returns-no-receipt",
+        "score": 0.6770454583213524
+      }
+    ]
+  },
+  {
+    "q": "Where can staff park?",
+    "rank": null,
+    "top": [
+      {
+        "id": "conduct-fire",
+        "score": 0.6977981213781588
+      },
+      {
+        "id": "about-contacts",
+        "score": 0.6930113536812698
+      },
+      {
+        "id": "conduct-locking",
+        "score": 0.692149755147872
+      },
+      {
+        "id": "pay-discount",
+        "score": 0.6850658480852223
+      }
+    ]
+  },
+  {
+    "q": "What's the area manager's phone number?",
+    "rank": null,
+    "top": [
+      {
+        "id": "about-contacts",
+        "score": 0.6890476045106384
+      },
+      {
+        "id": "conduct-phones",
+        "score": 0.666905879243471
+      },
+      {
+        "id": "hours-lateness",
+        "score": 0.6666594826327747
+      },
+      {
+        "id": "sick-return",
+        "score": 0.6488351220767716
+      }
+    ]
+  }
+]

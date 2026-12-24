@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --desk: light-dark(#f5f6f1, #131c1a);
+        background: var(--desk);
+      }
+      :root[data-theme="Light"] { color-scheme: light; }
+      :root[data-theme="Dark"] { color-scheme: dark; }
+    </style>
+    <script>
+      let theme
+      try { theme = localStorage.getItem('theme') } catch {}
+      document.documentElement.dataset.theme = ['Light', 'Dark'].includes(theme) ? theme : 'System'
+    </script>
+    <meta name="description" content="Ask a question about a sample staff handbook and see the exact lines each answer comes from." />
+    <title>Ask the Handbook</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

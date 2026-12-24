@@ -1,0 +1,38 @@
+{
+  "pipeline": "6caefc0b1c1da9745aadb5ec10afc9137a91236a46c25248afd3ad17bad66a23",
+  "answers": {
+    "A customer's kettle broke after four months. Can they get a refund?": {
+      "status": "answered",
+      "answer": "After 90 days, a repair or replacement is offered first, and a refund is only provided if neither is possible.",
+      "citations": [
+        "returns-faulty.3"
+      ]
+    },
+    "How much notice do I give for a two-week holiday?": {
+      "status": "answered",
+      "answer": "You must give at least four weeks' notice for leave of four days or more.",
+      "citations": [
+        "leave-requests.2"
+      ]
+    },
+    "What should I do if I'm too ill to work?": {
+      "status": "answered",
+      "answer": "You must phone the duty manager at least one hour before your shift starts. You must also phone again each day you are off, unless a return date has been agreed.",
+      "citations": [
+        "sick-reporting.1",
+        "sick-reporting.3"
+      ]
+    },
+    "When does the shop close on Thursdays?": {
+      "status": "answered",
+      "answer": "On Thursdays, the shop closes at 8:00 pm.",
+      "citations": [
+        "hours-shop.3"
+      ]
+    },
+    "Do staff get a company pension?": {
+      "status": "not_found",
+      "answer": "The handbook doesn't cover this."
+    }
+  }
+}

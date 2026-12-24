@@ -1,0 +1,931 @@
+[
+  {
+    "model": "gemma",
+    "q": "How late are you open on Thursdays?",
+    "run": 0,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "On Thursdays, the shop opens at 9:00 am and closes at 8:00 pm.",
+    "citations": [
+      "hours-shop.3"
+    ],
+    "tokensIn": 691,
+    "tokensOut": 44,
+    "neurons": 6.899999618530273,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "How late are you open on Thursdays?",
+    "run": 1,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "On Thursdays, the shop opens at 9:00 am and closes at 8:00 pm.",
+    "citations": [
+      "hours-shop.3"
+    ],
+    "tokensIn": 691,
+    "tokensOut": 44,
+    "neurons": 6.899999618530273,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "How late are you open on Thursdays?",
+    "run": 2,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "On Thursdays, the shop opens at 9:00 am and closes at 8:00 pm.",
+    "citations": [
+      "hours-shop.3"
+    ],
+    "tokensIn": 691,
+    "tokensOut": 44,
+    "neurons": 6.899999618530273,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "Can I pick up my order on a Sunday?",
+    "run": 0,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "No, the collection desk is closed on Sundays, even though the shop is open.",
+    "citations": [
+      "hours-collection.2"
+    ],
+    "tokensIn": 673,
+    "tokensOut": 38,
+    "neurons": 6.572726726531982,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "Can I pick up my order on a Sunday?",
+    "run": 1,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "No, the collection desk is closed on Sundays, even though the shop is open.",
+    "citations": [
+      "hours-collection.2"
+    ],
+    "tokensIn": 673,
+    "tokensOut": 38,
+    "neurons": 6.572726726531982,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "Can I pick up my order on a Sunday?",
+    "run": 2,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "No, the collection desk is closed on Sundays, even though the shop is open.",
+    "citations": [
+      "hours-collection.2"
+    ],
+    "tokensIn": 673,
+    "tokensOut": 38,
+    "neurons": 6.572726726531982,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "How much notice do I need to book a two week holiday?",
+    "run": 0,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "You must give at least four weeks' notice for leave of four days or more.",
+    "citations": [
+      "leave-requests.2"
+    ],
+    "tokensIn": 553,
+    "tokensOut": 38,
+    "neurons": 6.063636302947998,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "How much notice do I need to book a two week holiday?",
+    "run": 1,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "You must give at least four weeks' notice for leave of four days or more.",
+    "citations": [
+      "leave-requests.2"
+    ],
+    "tokensIn": 552,
+    "tokensOut": 38,
+    "neurons": 5.181817054748535,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "How much notice do I need to book a two week holiday?",
+    "run": 2,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "You must give at least four weeks' notice for leave of four days or more.",
+    "citations": [
+      "leave-requests.2"
+    ],
+    "tokensIn": 553,
+    "tokensOut": 38,
+    "neurons": 6.063636302947998,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "What happens to leave I haven't used by the end of the year?",
+    "run": 0,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "You can carry over up to five unused days into the next leave year, but they must be used by 31 March or they are lost. Unused leave is not paid out unless you are leaving the company.",
+    "citations": [
+      "leave-carryover.1",
+      "leave-carryover.2",
+      "leave-carryover.3"
+    ],
+    "tokensIn": 535,
+    "tokensOut": 82,
+    "neurons": 7.09999942779541,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "What happens to leave I haven't used by the end of the year?",
+    "run": 1,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "You can carry over up to five unused days into the next leave year, but they must be used by 31 March or they are lost. Unused leave is not paid out unless you are leaving the company.",
+    "citations": [
+      "leave-carryover.1",
+      "leave-carryover.2",
+      "leave-carryover.3"
+    ],
+    "tokensIn": 535,
+    "tokensOut": 82,
+    "neurons": 6.518180847167969,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "What happens to leave I haven't used by the end of the year?",
+    "run": 2,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "You can carry over up to five unused days into the next leave year, but they must be used by 31 March or they are lost. Unused leave is not paid out unless you are leaving the company.",
+    "citations": [
+      "leave-carryover.1",
+      "leave-carryover.2",
+      "leave-carryover.3"
+    ],
+    "tokensIn": 535,
+    "tokensOut": 82,
+    "neurons": 6.227272033691406,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "Can I text my manager to say I'm sick?",
+    "run": 0,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "No, text messages do not count as reporting sickness. You must phone the duty manager at least one hour before your shift starts.",
+    "citations": [
+      "sick-reporting.1",
+      "sick-reporting.2"
+    ],
+    "tokensIn": 556,
+    "tokensOut": 54,
+    "neurons": 5.654544830322266,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "Can I text my manager to say I'm sick?",
+    "run": 1,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "No, text messages do not count as reporting sickness. You must phone the duty manager at least one hour before your shift starts.",
+    "citations": [
+      "sick-reporting.1",
+      "sick-reporting.2"
+    ],
+    "tokensIn": 556,
+    "tokensOut": 54,
+    "neurons": 5.945453643798828,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "Can I text my manager to say I'm sick?",
+    "run": 2,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "No, text messages do not count as reporting sickness. You must phone the duty manager at least one hour before your shift starts.",
+    "citations": [
+      "sick-reporting.1",
+      "sick-reporting.2"
+    ],
+    "tokensIn": 556,
+    "tokensOut": 54,
+    "neurons": 5.945453643798828,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "Do I get paid if I'm off ill for three weeks?",
+    "run": 0,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "You will receive full pay for the first 10 working days and half pay for the next 10 working days, provided you have completed your three-month probation. After those 20 working days, sickness absence is unpaid.",
+    "citations": [
+      "sick-pay.1",
+      "sick-pay.2",
+      "sick-pay.3",
+      "sick-pay.4"
+    ],
+    "tokensIn": 579,
+    "tokensOut": 90,
+    "neurons": 7.1363630294799805,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "Do I get paid if I'm off ill for three weeks?",
+    "run": 1,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "You will receive full pay for the first 10 working days and half pay for the next 10 working days, provided you have completed your three-month probation. After those 20 working days, sickness absence is unpaid.",
+    "citations": [
+      "sick-pay.1",
+      "sick-pay.2",
+      "sick-pay.3",
+      "sick-pay.4"
+    ],
+    "tokensIn": 580,
+    "tokensOut": 90,
+    "neurons": 7.7272725105285645,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "Do I get paid if I'm off ill for three weeks?",
+    "run": 2,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "You will receive full pay for the first 10 working days and half pay for the next 10 working days. After that, sickness absence is unpaid.",
+    "citations": [
+      "sick-pay.1",
+      "sick-pay.2",
+      "sick-pay.3"
+    ],
+    "tokensIn": 579,
+    "tokensOut": 68,
+    "neurons": 4.499997615814209,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "A customer's kettle broke after four months. Can they have their money back?",
+    "run": 0,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "After 90 days, a refund is only offered if a repair or replacement is not possible. Since the kettle broke after four months, it falls into this category.",
+    "citations": [
+      "returns-faulty.3"
+    ],
+    "tokensIn": 576,
+    "tokensOut": 56,
+    "neurons": 6.763636112213135,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "A customer's kettle broke after four months. Can they have their money back?",
+    "run": 1,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "After 90 days, a repair or replacement is offered first, and a refund is only provided if neither is possible.",
+    "citations": [
+      "returns-faulty.3"
+    ],
+    "tokensIn": 576,
+    "tokensOut": 47,
+    "neurons": 6.518181800842285,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "A customer's kettle broke after four months. Can they have their money back?",
+    "run": 2,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "After 90 days, a repair or replacement is offered first, and a refund is only provided if neither is possible.",
+    "citations": [
+      "returns-faulty.3"
+    ],
+    "tokensIn": 575,
+    "tokensOut": 47,
+    "neurons": 5.636362552642822,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "Can someone get cash back on a sale item they changed their mind about?",
+    "run": 0,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "No, sale items cannot be refunded in cash unless they are faulty.",
+    "citations": [
+      "returns-sale.2"
+    ],
+    "tokensIn": 510,
+    "tokensOut": 35,
+    "neurons": 4.7181806564331055,
+    "outcome": "wrong"
+  },
+  {
+    "model": "gemma",
+    "q": "Can someone get cash back on a sale item they changed their mind about?",
+    "run": 1,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "No, sale items cannot be refunded in cash unless they are faulty.",
+    "citations": [
+      "returns-sale.2"
+    ],
+    "tokensIn": 510,
+    "tokensOut": 35,
+    "neurons": 5.590909004211426,
+    "outcome": "wrong"
+  },
+  {
+    "model": "gemma",
+    "q": "Can someone get cash back on a sale item they changed their mind about?",
+    "run": 2,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "No, sale items cannot be refunded in cash unless they are faulty.",
+    "citations": [
+      "returns-sale.2"
+    ],
+    "tokensIn": 510,
+    "tokensOut": 35,
+    "neurons": 4.7181806564331055,
+    "outcome": "wrong"
+  },
+  {
+    "model": "gemma",
+    "q": "How much can I give an unhappy customer without asking anyone?",
+    "run": 0,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "You can offer a goodwill gesture of up to $25 in store credit without approval.",
+    "citations": [
+      "complaints-goodwill.1"
+    ],
+    "tokensIn": 607,
+    "tokensOut": 41,
+    "neurons": 5.763635635375977,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "How much can I give an unhappy customer without asking anyone?",
+    "run": 1,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "You can offer a goodwill gesture of up to $25 in store credit without approval.",
+    "citations": [
+      "complaints-goodwill.1"
+    ],
+    "tokensIn": 607,
+    "tokensOut": 41,
+    "neurons": 5.763635635375977,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "How much can I give an unhappy customer without asking anyone?",
+    "run": 2,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "You can offer a goodwill gesture of up to $25 in store credit without approval.",
+    "citations": [
+      "complaints-goodwill.1"
+    ],
+    "tokensIn": 607,
+    "tokensOut": 41,
+    "neurons": 6.054544448852539,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "What's my discount on sale stuff?",
+    "run": 0,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "You get 10% off sale items.",
+    "citations": [
+      "pay-discount.1"
+    ],
+    "tokensIn": 548,
+    "tokensOut": 31,
+    "neurons": 4.954544544219971,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "What's my discount on sale stuff?",
+    "run": 1,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "You get 10% off sale items.",
+    "citations": [
+      "pay-discount.1"
+    ],
+    "tokensIn": 548,
+    "tokensOut": 31,
+    "neurons": 4.954544544219971,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "What's my discount on sale stuff?",
+    "run": 2,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "You get 10% off sale items.",
+    "citations": [
+      "pay-discount.1"
+    ],
+    "tokensIn": 548,
+    "tokensOut": 31,
+    "neurons": 5.245453834533691,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "The 28th is a Sunday this month, when do I get paid?",
+    "run": 0,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "You will be paid on the last working day before the 28th.",
+    "citations": [
+      "pay-day.2"
+    ],
+    "tokensIn": 546,
+    "tokensOut": 37,
+    "neurons": 5.099998950958252,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "The 28th is a Sunday this month, when do I get paid?",
+    "run": 1,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "You will be paid on the last working day before the 28th.",
+    "citations": [
+      "pay-day.2"
+    ],
+    "tokensIn": 547,
+    "tokensOut": 37,
+    "neurons": 5.981818199157715,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "The 28th is a Sunday this month, when do I get paid?",
+    "run": 2,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "Since the 28th falls on a weekend, you will be paid on the last working day before it.",
+    "citations": [
+      "pay-day.2"
+    ],
+    "tokensIn": 546,
+    "tokensOut": 44,
+    "neurons": 5.290907859802246,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "A supplier wants to give me a $50 hamper. Is that okay?",
+    "run": 0,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "No, you must politely refuse any gift worth more than $30 and inform your store manager about the offer.",
+    "citations": [
+      "conduct-gifts.2"
+    ],
+    "tokensIn": 584,
+    "tokensOut": 44,
+    "neurons": 5.927271842956543,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "A supplier wants to give me a $50 hamper. Is that okay?",
+    "run": 1,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "No, you must politely refuse any gift worth more than $30 and inform your store manager.",
+    "citations": [
+      "conduct-gifts.2"
+    ],
+    "tokensIn": 584,
+    "tokensOut": 41,
+    "neurons": 5.554544448852539,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "A supplier wants to give me a $50 hamper. Is that okay?",
+    "run": 2,
+    "answerable": true,
+    "valid": true,
+    "status": "answered",
+    "answer": "No, you must politely refuse any gift worth more than $30 and inform your store manager about the offer.",
+    "citations": [
+      "conduct-gifts.2"
+    ],
+    "tokensIn": 584,
+    "tokensOut": 44,
+    "neurons": 5.6363630294799805,
+    "outcome": "correct"
+  },
+  {
+    "model": "gemma",
+    "q": "What's the shop's address?",
+    "run": 0,
+    "answerable": false,
+    "valid": true,
+    "status": "not_found",
+    "answer": "",
+    "citations": [],
+    "tokensIn": 703,
+    "tokensOut": 18,
+    "neurons": 4.263633728027344,
+    "outcome": "refused"
+  },
+  {
+    "model": "gemma",
+    "q": "What's the shop's address?",
+    "run": 1,
+    "answerable": false,
+    "valid": true,
+    "status": "not_found",
+    "answer": "",
+    "citations": [],
+    "tokensIn": 704,
+    "tokensOut": 18,
+    "neurons": 6.890908718109131,
+    "outcome": "refused"
+  },
+  {
+    "model": "gemma",
+    "q": "What's the shop's address?",
+    "run": 2,
+    "answerable": false,
+    "valid": true,
+    "status": "not_found",
+    "answer": "",
+    "citations": [],
+    "tokensIn": 704,
+    "tokensOut": 18,
+    "neurons": 6.890908718109131,
+    "outcome": "refused"
+  },
+  {
+    "model": "gemma",
+    "q": "Do staff get a company pension?",
+    "run": 0,
+    "answerable": false,
+    "valid": true,
+    "status": "not_found",
+    "answer": "",
+    "citations": [],
+    "tokensIn": 623,
+    "tokensOut": 18,
+    "neurons": 6.154545307159424,
+    "outcome": "refused"
+  },
+  {
+    "model": "gemma",
+    "q": "Do staff get a company pension?",
+    "run": 1,
+    "answerable": false,
+    "valid": true,
+    "status": "not_found",
+    "answer": "",
+    "citations": [],
+    "tokensIn": 622,
+    "tokensOut": 18,
+    "neurons": 5.272726058959961,
+    "outcome": "refused"
+  },
+  {
+    "model": "gemma",
+    "q": "Do staff get a company pension?",
+    "run": 2,
+    "answerable": false,
+    "valid": true,
+    "status": "not_found",
+    "answer": "",
+    "citations": [],
+    "tokensIn": 622,
+    "tokensOut": 18,
+    "neurons": 5.272726058959961,
+    "outcome": "refused"
+  },
+  {
+    "model": "gemma",
+    "q": "Can I bring my dog to work?",
+    "run": 0,
+    "answerable": false,
+    "valid": true,
+    "status": "not_found",
+    "answer": "",
+    "citations": [],
+    "tokensIn": 541,
+    "tokensOut": 18,
+    "neurons": 5.409090995788574,
+    "outcome": "refused"
+  },
+  {
+    "model": "gemma",
+    "q": "Can I bring my dog to work?",
+    "run": 1,
+    "answerable": false,
+    "valid": true,
+    "status": "not_found",
+    "answer": "",
+    "citations": [],
+    "tokensIn": 540,
+    "tokensOut": 18,
+    "neurons": 4.527271747589111,
+    "outcome": "refused"
+  },
+  {
+    "model": "gemma",
+    "q": "Can I bring my dog to work?",
+    "run": 2,
+    "answerable": false,
+    "valid": true,
+    "status": "not_found",
+    "answer": "",
+    "citations": [],
+    "tokensIn": 540,
+    "tokensOut": 18,
+    "neurons": 4.818181037902832,
+    "outcome": "refused"
+  },
+  {
+    "model": "gemma",
+    "q": "How much is delivery on online orders?",
+    "run": 0,
+    "answerable": false,
+    "valid": true,
+    "status": "not_found",
+    "answer": "",
+    "citations": [],
+    "tokensIn": 600,
+    "tokensOut": 18,
+    "neurons": 5.072726249694824,
+    "outcome": "refused"
+  },
+  {
+    "model": "gemma",
+    "q": "How much is delivery on online orders?",
+    "run": 1,
+    "answerable": false,
+    "valid": true,
+    "status": "not_found",
+    "answer": "",
+    "citations": [],
+    "tokensIn": 600,
+    "tokensOut": 18,
+    "neurons": 5.072726249694824,
+    "outcome": "refused"
+  },
+  {
+    "model": "gemma",
+    "q": "How much is delivery on online orders?",
+    "run": 2,
+    "answerable": false,
+    "valid": true,
+    "status": "not_found",
+    "answer": "",
+    "citations": [],
+    "tokensIn": 600,
+    "tokensOut": 18,
+    "neurons": 5.072726249694824,
+    "outcome": "refused"
+  },
+  {
+    "model": "gemma",
+    "q": "Do I get extra pay for working Sundays?",
+    "run": 0,
+    "answerable": false,
+    "valid": true,
+    "status": "not_found",
+    "answer": "",
+    "citations": [],
+    "tokensIn": 543,
+    "tokensOut": 18,
+    "neurons": 4.554544448852539,
+    "outcome": "refused"
+  },
+  {
+    "model": "gemma",
+    "q": "Do I get extra pay for working Sundays?",
+    "run": 1,
+    "answerable": false,
+    "valid": true,
+    "status": "not_found",
+    "answer": "",
+    "citations": [],
+    "tokensIn": 543,
+    "tokensOut": 18,
+    "neurons": 4.554544448852539,
+    "outcome": "refused"
+  },
+  {
+    "model": "gemma",
+    "q": "Do I get extra pay for working Sundays?",
+    "run": 2,
+    "answerable": false,
+    "valid": true,
+    "status": "not_found",
+    "answer": "",
+    "citations": [],
+    "tokensIn": 544,
+    "tokensOut": 18,
+    "neurons": 5.436363697052002,
+    "outcome": "refused"
+  },
+  {
+    "model": "gemma",
+    "q": "Do you price match other shops?",
+    "run": 0,
+    "answerable": false,
+    "valid": true,
+    "status": "not_found",
+    "answer": "",
+    "citations": [],
+    "tokensIn": 546,
+    "tokensOut": 18,
+    "neurons": 4.581817150115967,
+    "outcome": "refused"
+  },
+  {
+    "model": "gemma",
+    "q": "Do you price match other shops?",
+    "run": 1,
+    "answerable": false,
+    "valid": true,
+    "status": "not_found",
+    "answer": "",
+    "citations": [],
+    "tokensIn": 546,
+    "tokensOut": 18,
+    "neurons": 4.581817150115967,
+    "outcome": "refused"
+  },
+  {
+    "model": "gemma",
+    "q": "Do you price match other shops?",
+    "run": 2,
+    "answerable": false,
+    "valid": true,
+    "status": "not_found",
+    "answer": "",
+    "citations": [],
+    "tokensIn": 546,
+    "tokensOut": 18,
+    "neurons": 4.581817150115967,
+    "outcome": "refused"
+  },
+  {
+    "model": "gemma",
+    "q": "Where can staff park?",
+    "run": 0,
+    "answerable": false,
+    "valid": true,
+    "status": "not_found",
+    "answer": "",
+    "citations": [],
+    "tokensIn": 564,
+    "tokensOut": 18,
+    "neurons": 4.745453834533691,
+    "outcome": "refused"
+  },
+  {
+    "model": "gemma",
+    "q": "Where can staff park?",
+    "run": 1,
+    "answerable": false,
+    "valid": true,
+    "status": "not_found",
+    "answer": "",
+    "citations": [],
+    "tokensIn": 564,
+    "tokensOut": 18,
+    "neurons": 4.745453834533691,
+    "outcome": "refused"
+  },
+  {
+    "model": "gemma",
+    "q": "Where can staff park?",
+    "run": 2,
+    "answerable": false,
+    "valid": true,
+    "status": "not_found",
+    "answer": "",
+    "citations": [],
+    "tokensIn": 564,
+    "tokensOut": 18,
+    "neurons": 4.745453834533691,
+    "outcome": "refused"
+  },
+  {
+    "model": "gemma",
+    "q": "What's the area manager's phone number?",
+    "run": 0,
+    "answerable": false,
+    "valid": true,
+    "status": "not_found",
+    "answer": "",
+    "citations": [],
+    "tokensIn": 548,
+    "tokensOut": 18,
+    "neurons": 4.59999942779541,
+    "outcome": "refused"
+  },
+  {
+    "model": "gemma",
+    "q": "What's the area manager's phone number?",
+    "run": 1,
+    "answerable": false,
+    "valid": true,
+    "status": "not_found",
+    "answer": "",
+    "citations": [],
+    "tokensIn": 548,
+    "tokensOut": 18,
+    "neurons": 4.59999942779541,
+    "outcome": "refused"
+  },
+  {
+    "model": "gemma",
+    "q": "What's the area manager's phone number?",
+    "run": 2,
+    "answerable": false,
+    "valid": true,
+    "status": "not_found",
+    "answer": "",
+    "citations": [],
+    "tokensIn": 548,
+    "tokensOut": 18,
+    "neurons": 4.59999942779541,
+    "outcome": "refused"
+  }
+]
